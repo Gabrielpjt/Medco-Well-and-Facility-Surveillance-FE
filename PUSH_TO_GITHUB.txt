@@ -1,0 +1,25 @@
+# Command untuk Push ke GitHub
+
+## LANGKAH 1: Setup Awal (Sekali Saja)
+
+git init
+git remote add origin https://github.com/Gabrielpjt/Medco-Well-and-Facility-Surveillance-FE.git
+git remote -v
+
+## LANGKAH 2: Push Pertama Kali
+
+git add .
+git commit -m "Initial commit: Medco Well and Facility Surveillance App with OCR feature"
+git branch -M main
+git push -u origin main
+
+## LANGKAH 3: Update Selanjutnya
+
+git add .
+git commit -m "Deskripsi perubahan"
+git push
+
+## CATATAN PENTING:
+- Gunakan Personal Access Token sebagai password
+- Buat token di: https://github.com/settings/tokens
+- Pilih scope: repo (full control)
